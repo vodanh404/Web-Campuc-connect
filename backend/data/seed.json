@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "areas": ["Nhổn", "Minh Khai", "Nguyên Xá", "Cầu Diễn", "Tây Tựu", "Phú Diễn"],
+    "faculties": {
+      "Khoa Điện": ["Công nghệ kỹ thuật điện, điện tử", "Hệ thống điện"],
+      "Khoa Điện tử": ["Công nghệ kỹ thuật điện tử - viễn thông", "Công nghệ kỹ thuật máy tính"],
+      "Khoa Tự động hóa": ["Công nghệ kỹ thuật điều khiển và tự động hóa", "Robot và trí tuệ nhân tạo"],
+      "Khoa Công nghệ thông tin": ["Khoa học máy tính", "Kỹ thuật phần mềm", "Hệ thống thông tin", "An toàn thông tin"],
+      "Khoa Cơ khí": ["Công nghệ chế tạo máy", "Cơ điện tử"],
+      "Khoa Công nghệ ô tô": ["Công nghệ kỹ thuật ô tô"],
+      "Khoa Kế toán - Kiểm toán": ["Kế toán", "Kiểm toán"],
+      "Khoa Quản trị kinh doanh": ["Quản trị kinh doanh", "Marketing"],
+      "Khoa Ngoại ngữ": ["Ngôn ngữ Anh", "Ngôn ngữ Trung Quốc"],
+      "Khoa khác": []
+    },
+    "cohorts": ["K16", "K17", "K18", "K19", "K20", "K21"],
+    "genders": ["Nữ", "Nam", "Khác"],
+    "habits": [["clean", "Sạch sẽ"], ["cook", "Nấu ăn"], ["pet", "Nuôi thú cưng"], ["smoke", "Hút thuốc"]],
+    "schedules": [["early", "Ngủ sớm"], ["night", "Cú đêm"], ["flex", "Linh hoạt"]],
+    "skills_soft": ["Giao tiếp", "Làm việc nhóm", "Quản lý thời gian", "Thuyết trình", "Giải quyết vấn đề", "Tiếng Anh (đọc tài liệu)"],
+    "skills_tech": ["Python", "C/C++", "STM32", "KiCad / Altium", "AutoCAD", "SolidWorks", "PLC", "Arduino", "MATLAB", "Excel", "Git", "HTML/CSS/JS", "SQL"],
+    "amenities": ["Điều hòa", "Nóng lạnh", "Wifi", "Máy giặt", "Bếp chung", "Chỗ để xe"],
+    "report_reasons": ["Thông tin không đúng sự thật", "Yêu cầu đặt cọc trước khi xem phòng", "Giả mạo danh tính sinh viên", "Nội dung quấy rối hoặc không phù hợp"],
+    "package": {
+      "name": "Gói đăng tin",
+      "price": 2000000,
+      "unit": "chiến dịch",
+      "note": "Đề xuất cho bản thử nghiệm, nhóm dự án có thể điều chỉnh sau khi lấy phản hồi.",
+      "rows": [
+        ["Kiểm duyệt", "Tin được xem xét trước khi hiển thị cho sinh viên"],
+        ["Kết nối", "Thông tin liên hệ chỉ hiện sau khi hai bên đồng ý"],
+        ["Dữ liệu sinh viên", "Không chia sẻ danh sách hay hồ sơ sinh viên cho chủ trọ"],
+        ["Phí", "Phí cố định mỗi chiến dịch, chưa tính hoa hồng"],
+        ["Báo cáo", "Tin bị báo cáo sai sự thật sẽ bị gỡ và xem xét lại"]
+      ]
+    }
+  },
+  "profiles": [
+    {"id": "p1", "name": "Hùng M.", "gender": "Nam", "faculty": "Khoa Công nghệ thông tin", "cohort": "K18", "areas": ["Nhổn", "Minh Khai"], "min": 1.5, "max": 2.5, "sched": "night", "habits": ["clean", "cook"], "no_smoke": true, "no_pet": false, "bio": "Hay code tối, cần phòng yên tĩnh. Cuối tuần thích nấu ăn chung.", "contact": "Zalo (demo): 0900 000 001"},
+    {"id": "p2", "name": "Linh T.", "gender": "Nữ", "faculty": "Khoa Kế toán - Kiểm toán", "cohort": "K19", "areas": ["Nhổn", "Cầu Diễn"], "min": 1.2, "max": 2.0, "sched": "early", "habits": ["clean", "cook"], "no_smoke": true, "no_pet": true, "bio": "Đi học sớm, thích phòng gọn gàng. Có thể chia lịch nấu ăn.", "contact": "Zalo (demo): 0900 000 002"},
+    {"id": "p3", "name": "Quân P.", "gender": "Nam", "faculty": "Khoa Điện", "cohort": "K17", "areas": ["Minh Khai", "Nguyên Xá"], "min": 1.8, "max": 3.0, "sched": "flex", "habits": ["clean", "pet"], "no_smoke": false, "no_pet": false, "bio": "Nuôi một bé mèo, ưu tiên khu gần cổng trường.", "contact": "Zalo (demo): 0900 000 003"},
+    {"id": "p4", "name": "Trang N.", "gender": "Nữ", "faculty": "Khoa Công nghệ thông tin", "cohort": "K18", "areas": ["Nhổn", "Tây Tựu"], "min": 1.0, "max": 2.2, "sched": "early", "habits": ["clean"], "no_smoke": true, "no_pet": false, "bio": "Tìm 1 bạn nữ ở ghép, ngân sách vừa phải, gần trạm xe buýt.", "contact": "Zalo (demo): 0900 000 004"},
+    {"id": "p5", "name": "Đạt V.", "gender": "Nam", "faculty": "Khoa Tự động hóa", "cohort": "K19", "areas": ["Nhổn", "Phú Diễn"], "min": 1.3, "max": 2.3, "sched": "night", "habits": ["cook"], "no_smoke": true, "no_pet": true, "bio": "Làm đồ án nhúng nên hay thức khuya. Cần góc làm việc riêng.", "contact": "Zalo (demo): 0900 000 005"},
+    {"id": "p6", "name": "Mai A.", "gender": "Nữ", "faculty": "Khoa Ngoại ngữ", "cohort": "K17", "areas": ["Minh Khai", "Nhổn"], "min": 1.6, "max": 2.8, "sched": "early", "habits": ["clean", "cook", "pet"], "no_smoke": true, "no_pet": false, "bio": "Thích nấu ăn, có thể mang theo một bé cún nhỏ.", "contact": "Zalo (demo): 0900 000 006"},
+    {"id": "p7", "name": "Khoa L.", "gender": "Nam", "faculty": "Khoa Cơ khí", "cohort": "K20", "areas": ["Cầu Diễn", "Tây Tựu"], "min": 1.0, "max": 1.8, "sched": "flex", "habits": ["smoke"], "no_smoke": false, "no_pet": true, "bio": "Ngân sách tiết kiệm, đi thực hành xưởng thường xuyên.", "contact": "Zalo (demo): 0900 000 007"},
+    {"id": "p8", "name": "Ngọc B.", "gender": "Nữ", "faculty": "Khoa Điện tử", "cohort": "K18", "areas": ["Nhổn", "Minh Khai", "Nguyên Xá"], "min": 1.5, "max": 2.6, "sched": "night", "habits": ["clean", "cook"], "no_smoke": true, "no_pet": false, "bio": "Học thiết kế mạch, hay ở thư viện tối. Dễ tính, ưu tiên sạch sẽ.", "contact": "Zalo (demo): 0900 000 008"}
+  ],
+  "rooms": [
+    {"id": "r1", "title": "Phòng 2 chỗ khu Nhổn, gần trạm tàu điện", "area": "Nhổn", "price": 1.4, "slots": 1, "amenities": ["Điều hòa", "Nóng lạnh", "Wifi"], "description": "Phòng khép kín, cần 1 bạn ở ghép. Giờ giấc tự do, có chỗ để xe.", "host": "Chủ trọ mẫu A", "contact": "Zalo (demo): 0900 100 001"},
+    {"id": "r2", "title": "Phòng 3 chỗ gần Minh Khai", "area": "Minh Khai", "price": 1.1, "slots": 2, "amenities": ["Quạt trần", "Wifi", "Bếp chung"], "description": "Phòng rộng, ở ghép 3 người, bếp dùng chung theo lịch.", "host": "Chủ trọ mẫu B", "contact": "Zalo (demo): 0900 100 002"},
+    {"id": "r3", "title": "Phòng gác xép khu Cầu Diễn", "area": "Cầu Diễn", "price": 1.8, "slots": 1, "amenities": ["Điều hòa", "Máy giặt", "Wifi"], "description": "Gác xép thoáng, có máy giặt chung. Không hút thuốc trong phòng.", "host": "Chủ trọ mẫu C", "contact": "Zalo (demo): 0900 100 003"},
+    {"id": "r4", "title": "Phòng 2 chỗ khu Tây Tựu", "area": "Tây Tựu", "price": 1.0, "slots": 1, "amenities": ["Quạt trần", "Wifi"], "description": "Giá mềm cho sinh viên năm đầu, có sân phơi đồ.", "host": "Chủ trọ mẫu D", "contact": "Zalo (demo): 0900 100 004"}
+  ]
+}
